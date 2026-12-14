@@ -22,7 +22,7 @@ He participado en productos con usuarios reales, modernizado sistemas empresaria
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,astro,flutter,py,nodejs,express,supabase,postgres,mysql,git,github,figma,vercel,linux,ubuntu,windows&perline=7" alt="Tecnologías y herramientas">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,vue,astro,tailwind,flutter,py,nodejs,express,supabase,postgres,mysql,git,github,figma,vercel,linux,windows,opencode,claude&theme=dark&perline=8" alt="Tecnologías y herramientas">
 
 </div>
 
@@ -49,7 +49,7 @@ Plataforma web para explorar, filtrar y compartir bases de Clash of Clans.
 ---
 
 ### inge
-Gestor de tareas académicas organizadas por asignatura y trimestre.
+Gestor de tareas académicas organizadas por asignatura y trimestre, con progreso y panel de administración.
 
 **Astro · React · Tailwind CSS · Supabase**
 
@@ -59,12 +59,22 @@ Gestor de tareas académicas organizadas por asignatura y trimestre.
 ---
 
 ### diezmapp
-Proyecto académico: gestión de diezmos, ofrendas y reportes por iglesia.
+Proyecto académico: aplicación web para administrar diezmos, ofrendas, transferencias y reportes por iglesia.
 
 **Vue · Vite · PrimeVue · Node.js · Express · PostgreSQL**
 
 [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/deivermperniah/diezmapp)
 [![Demo](https://img.shields.io/badge/Demo-0f766e?style=flat-square&logo=vercel&logoColor=white)](https://diezmapp.vercel.app/)
+
+---
+
+### cyberguard
+Proyecto académico: juego narrativo sobre la respuesta a un ransomware en IUNAV: decisiones, evidencias y laboratorio de phishing.
+
+**HTML · CSS · JavaScript**
+
+[![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/deivermperniah/cyberguard)
+[![Demo](https://img.shields.io/badge/Demo-0f766e?style=flat-square&logo=vercel&logoColor=white)](https://cyberguard-iunav.vercel.app/)
 
 ## 📊 Estadísticas
 
@@ -87,8 +97,6 @@ Proyecto académico: gestión de diezmos, ofrendas y reportes por iglesia.
 
 <p>
   <a href="mailto:deivermph@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email de contacto"></a>
-  <a href="https://wa.me/51927494171"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://t.me/+51927494171"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
 <div align="center">
