@@ -51,7 +51,7 @@ Plataforma web para explorar, filtrar y compartir bases de Clash of Clans.
 ### inge
 Gestor de tareas académicas por asignatura y trimestre, con progreso y panel de administración.
 
-**Astro · React · Tailwind CSS · Supabase**
+**Astro · React · TypeScript · Tailwind CSS · Supabase**
 
 [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/deivermperniah/inge)
 [![Demo](https://img.shields.io/badge/Demo-0f766e?style=flat-square&logo=vercel&logoColor=white)](https://inge-iunav.vercel.app/)
