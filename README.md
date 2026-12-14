@@ -49,7 +49,7 @@ Plataforma web para explorar, filtrar y compartir bases de Clash of Clans.
 ---
 
 ### inge
-Gestor de tareas académicas organizadas por asignatura y trimestre, con progreso y panel de administración.
+Gestor de tareas académicas por asignatura y trimestre, con progreso y panel de administración.
 
 **Astro · React · Tailwind CSS · Supabase**
 
