@@ -22,9 +22,3 @@
 
 - Revisar el README renderizado (banner, badges, enlaces y tablas).
 - Comprobar que los enlaces de cada proyecto y su demo responden.
-
-## Git y commits
-
-- Commits pequeños, uno por cambio, solo cuando el usuario lo pida.
-- Nunca hacer push, crear ramas ni reescribir el historial sin que se pida.
-- Formato: `<tipo>: <descripción breve en inglés, minúsculas, imperativo>`.
